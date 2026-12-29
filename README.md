@@ -1,3 +1,6 @@
+# 🦊 PIPY-FOX (Origin Project)
+
+> **Origin & Evolution:** PIPY-FOX is the **original** Parrot OS installer that started this project. A dedicated **Kali Linux** version — [**KALI-FOX**](https://github.com/cid-moosa/KALI-FOX) — was later built from it with Kali DKMS packaging, Rich TUI, and health-check/auto-heal diagnostics. This repository is archived and preserved as the origin release.
 
 **PIPY FOX** is a single-file Python 3 CLI automation script built for **Parrot OS**.(recommend os is **parrot** ,in kali this installation will not work property)  
 It automates installing drivers for **TP-Link USB Wi-Fi adapters (V2 / V3)**.
